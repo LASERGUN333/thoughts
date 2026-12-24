@@ -1,1 +1,1 @@
-Welcome to my collection of thoughts.
+Essays, reflections and intellectual explorations.
