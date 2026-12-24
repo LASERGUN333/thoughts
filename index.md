@@ -1,4 +1,3 @@
-Thoughts
 Essays, reflections and intellectual explorations.
 
 A collection of ideas, observations and explorations across philosophy, religion, history, technology and human thought.
